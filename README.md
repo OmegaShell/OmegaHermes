@@ -1,3 +1,7 @@
+<!-- omega-reference-overview -->
+> **OmegaShell research reference:** Hermes Agent runtime reference for Omega AI. This repository preserves upstream documentation and is maintained for evaluation in [Omega](https://github.com/OmegaShell/Omega). It is not a standalone released Omega product. Existing upstream attribution and license terms apply.
+<!-- end omega-reference-overview -->
+
 <p align="center">
   <img src="assets/banner.png" alt="Hermes Agent" width="100%">
 </p>
